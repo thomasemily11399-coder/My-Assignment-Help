@@ -1,0 +1,5 @@
+site_name: Academic Guides
+nav:
+  - Home: index.md
+theme:
+  name: readthedocs
